@@ -1,5 +1,4 @@
-@'
----
+﻿---
 name: Feature request
 about: Suggest a feature / slice task
 title: "[feat] "

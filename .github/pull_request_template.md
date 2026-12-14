@@ -1,5 +1,4 @@
-@'
-## What
+﻿## What
 
 <!-- Short description of the change -->
 

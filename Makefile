@@ -1,5 +1,4 @@
-@'
-.PHONY: help backend-run backend-test mobile-run mobile-test
+﻿.PHONY: help backend-run backend-test mobile-run mobile-test
 
 help:
 	@echo "backend-run   Run Go API locally"

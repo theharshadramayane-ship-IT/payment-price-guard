@@ -1,5 +1,4 @@
-@'
-name: mobile-ci
+﻿name: mobile-ci
 
 on:
   pull_request:
@@ -17,5 +16,5 @@ jobs:
         with:
           channel: stable
       - name: Stub
-        run: echo "mobile CI stub — fill after Flutter project init"
+        run: echo "mobile CI stub â€” fill after Flutter project init"
 '@ | Set-Content -Path ".github\workflows\mobile-ci.yml" -Encoding UTF8

@@ -1,5 +1,4 @@
-@'
-name: backend-ci
+﻿name: backend-ci
 
 on:
   pull_request:
@@ -17,5 +16,5 @@ jobs:
         with:
           go-version: "1.22"
       - name: Stub
-        run: echo "backend CI stub — fill after Go module init"
+        run: echo "backend CI stub â€” fill after Go module init"
 '@ | Set-Content -Path ".github\workflows\backend-ci.yml" -Encoding UTF8
