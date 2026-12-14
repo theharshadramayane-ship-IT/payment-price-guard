@@ -1,5 +1,4 @@
-@'
-openapi: 3.0.3
+﻿openapi: 3.0.3
 info:
   title: payment-price-guard API
   version: 0.1.0

@@ -1,5 +1,4 @@
-@'
-# PRD — payment-price-guard
+﻿# PRD â€” payment-price-guard
 
 ## 1. Problem
 
@@ -8,12 +7,12 @@
 
 ## 2. Solution (2 Modules)
 
-### Module 1 — Digital Payment Security Assistant
+### Module 1 â€” Digital Payment Security Assistant
 - One-click payment kill switch
 - Real-time fraud interception (rule engine on Kafka stream)
 - Complaint aggregation + template generator + status tracking
 
-### Module 2 — Real-Time Price Comparison (Inflation Hedging)
+### Module 2 â€” Real-Time Price Comparison (Inflation Hedging)
 - Real-time price comparison for onion/garlic/oil/pulses
 - Price spike alerts
 - Substitute recommendations + real purchasing power calculator
@@ -42,15 +41,15 @@
 
 # ---------- docs/ARCHITECTURE.md ----------
 @'
-# Architecture — payment-price-guard
+# Architecture â€” payment-price-guard
 
 ## High-Level
-Flutter App ──HTTPS──► Go/Gin API ──► PostgreSQL
-│ │
-│ ├──► Redis (hot state, blacklist, kill-switch flags)
-│ └──► Kafka producer (events)
-│
-Kafka ──► Go consumers ──► rule engine (fraud / price alerts) ──► DB + push
+Flutter App â”€â”€HTTPSâ”€â”€â–º Go/Gin API â”€â”€â–º PostgreSQL
+â”‚ â”‚
+â”‚ â”œâ”€â”€â–º Redis (hot state, blacklist, kill-switch flags)
+â”‚ â””â”€â”€â–º Kafka producer (events)
+â”‚
+Kafka â”€â”€â–º Go consumers â”€â”€â–º rule engine (fraud / price alerts) â”€â”€â–º DB + push
 
 
 ## Components

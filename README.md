@@ -1,10 +1,9 @@
-@'
-# payment-price-guard
+﻿# payment-price-guard
 
 Monorepo for two modules:
 
-1. **Digital Payment Security Assistant** — Kill Switch + Fraud Interception + Complaint Aggregation
-2. **Real-Time Price Comparison for Everyday Consumables** — Inflation Hedging
+1. **Digital Payment Security Assistant** â€” Kill Switch + Fraud Interception + Complaint Aggregation
+2. **Real-Time Price Comparison for Everyday Consumables** â€” Inflation Hedging
 
 ## Tech Stack
 

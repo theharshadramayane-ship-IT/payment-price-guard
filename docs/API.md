@@ -1,5 +1,4 @@
-@'
-# API Notes
+﻿# API Notes
 
 Single source of truth: `contracts/openapi.yaml`.
 
