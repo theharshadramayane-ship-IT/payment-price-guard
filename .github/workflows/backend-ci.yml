@@ -1,0 +1,21 @@
+@'
+name: backend-ci
+
+on:
+  pull_request:
+    paths: ["backend/**"]
+  push:
+    branches: [main, develop]
+    paths: ["backend/**"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Stub
+        run: echo "backend CI stub — fill after Go module init"
+'@ | Set-Content -Path ".github\workflows\backend-ci.yml" -Encoding UTF8

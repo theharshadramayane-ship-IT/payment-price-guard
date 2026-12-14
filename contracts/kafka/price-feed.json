@@ -1,0 +1,18 @@
+@'
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PriceFeedEvent",
+  "type": "object",
+  "required": ["product_id", "price", "currency", "timestamp"],
+  "properties": {
+    "product_id": { "type": "string" },
+    "product_name": { "type": "string" },
+    "price": { "type": "number" },
+    "currency": { "type": "string", "default": "INR" },
+    "unit": { "type": "string" },
+    "location": { "type": "string" },
+    "source": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  }
+}
+'@ | Set-Content -Path "contracts\kafka\price-feed.json" -Encoding UTF8
